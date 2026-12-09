@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio | Week 1-4 Project</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <p class="brand">Alex Rivera — Web Portfolio</p>
+      <div class="header-controls">
+        <nav aria-label="Primary navigation">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button type="button" id="theme-toggle" class="theme-toggle" aria-pressed="false">
+          Dark Mode
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" aria-labelledby="about-heading">
+      <div class="about-layout">
+        <img src="images/profile.svg" alt="Illustrated portrait avatar of Alex Rivera" width="140" height="140" fetchpriority="high">
+        <div>
+          <h1 id="about-heading">About Me</h1>
+          <p>
+            Hello! I am Alex Rivera, a BCA student and aspiring front-end developer
+            focused on writing clean, semantic HTML and accessible user interfaces.
+            This portfolio demonstrates structured page sections, meaningful markup,
+            and responsive form design.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Skills</h2>
+      <ul class="skills-list">
+        <li>Semantic HTML5 &amp; Document Structure</li>
+        <li>Accessible Forms &amp; ARIA Landmarks</li>
+        <li>Responsive CSS Grid &amp; Flexbox</li>
+        <li>Modern JavaScript (ES6+)</li>
+        <li>Git &amp; GitHub Version Control</li>
+        <li>VS Code &amp; Browser DevTools</li>
+      </ul>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card">
+          <img src="images/project-1.svg" alt="Wireframe preview of the Responsive Resume Layout web page" width="400" height="220" loading="lazy">
+          <h3>Responsive Resume Layout</h3>
+          <p>A semantic single-page resume built with HTML5 landmarks, structured lists, and print-ready CSS typography.</p>
+          <a href="#contact">Request Demo</a>
+        </article>
+
+        <article class="project-card">
+          <img src="images/project-2.svg" alt="Interface preview of the Daily Task Tracker web application" width="400" height="220" loading="lazy">
+          <h3>Daily Task Tracker</h3>
+          <p>A lightweight productivity board featuring keyboard-accessible controls, clear status badges, and clean card grouping.</p>
+          <a href="#contact">Request Demo</a>
+        </article>
+
+        <article class="project-card">
+          <img src="images/project-3.svg" alt="Dashboard preview of the Campus Weather Widget interface" width="400" height="220" loading="lazy">
+          <h3>Campus Weather Widget</h3>
+          <p>A multi-panel forecast card layout displaying daily temperatures and alerts with high-contrast visual hierarchy.</p>
+          <a href="#contact">Request Demo</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <form id="contact-form" class="contact-form" action="#" method="POST" aria-labelledby="contact-heading" novalidate>
+        <div class="form-group">
+          <label for="contact-name">Name <span aria-hidden="true">*</span></label>
+          <input type="text" id="contact-name" name="name" autocomplete="name" enterkeyhint="next" required>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-email">Email <span aria-hidden="true">*</span></label>
+          <input type="email" id="contact-email" name="email" inputmode="email" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="email-error" required>
+          <span id="email-error" class="error-text" role="alert"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="contact-message">Message <span aria-hidden="true">*</span></label>
+          <textarea id="contact-message" name="message" rows="4" enterkeyhint="done" required></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+        <p id="form-status" class="status-text" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">
+    &uarr; Top
+  </button>
+
+  <footer>
+    <p>&copy; 2026 Alex Rivera. Built with semantic HTML5.</p>
+  </footer>
+</body>
+</html>
